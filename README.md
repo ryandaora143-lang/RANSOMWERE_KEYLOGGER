@@ -60,14 +60,17 @@ Os dois cenários reforçam que **nenhuma defesa isolada é suficiente**. Antiv�
 ## Estrutura do repositório
 
 ```
-RANSOWERE//KEYLOGGER/
+RANSOMWARE_KEYLOGGER/
 ├── README.md
-├── ransomware/
-│   └── (scripts do curso)
-├── keylogger/
-│   └── (scripts do curso)
-└── images/
-    └── (capturas de tela)
+├── reflexao-defesa.txt
+├── RANSOMWARE/
+│   └── (scripts do projeto)
+├── KEYLOGGER/
+│   └── (scripts do projeto)
+├── IMAGENS_RANSOMWARE/
+│   └── (capturas de tela)
+└── IMAGENS_KEYLOGGER/
+    └── 
 ```
 
 ## Aprendizados
