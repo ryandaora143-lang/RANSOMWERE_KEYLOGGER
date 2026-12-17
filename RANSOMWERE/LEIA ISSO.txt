@@ -1,0 +1,3 @@
+seus arquivos foram criptografados!
+envia 1 bitcoin para o endreço x e envie o comprovante
+depois disso, enviaremos a chave para recuperar seus dados

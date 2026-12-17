@@ -1,0 +1,27 @@
+# Reflexão sobre Defesa
+
+## Ransomware
+
+**Vetor de entrada mais comum:** phishing — e-mails ou anexos maliciosos que induzem a vítima a executar o malware.
+
+**Defesas mais relevantes:**
+
+- **Antivírus:** pode detectar a assinatura do arquivo malicioso antes da execução, ou identificar comportamento suspeito em tempo real (por exemplo, um padrão de muitos arquivos sendo criptografados em sequência rápida, algo que soluções modernas monitoram ativamente).
+- **Conscientização do usuário:** como o ransomware normalmente depende de a vítima interagir com um e-mail ou anexo malicioso, educar o usuário a reconhecer sinais de phishing é uma defesa de primeira linha. Alguns sinais a observar:
+  - Erros de ortografia e gramática no e-mail — mesmo com ataques cada vez mais sofisticados, boa parte do phishing ainda é malfeito e se aproveita da desinformação do alvo.
+  - Remetente suspeito ou inconsistente com o suposto emissor.
+  - Linguagem que tenta criar urgência ou medo ("sua conta será bloqueada", "ação necessária imediatamente"), uma tática clássica de engenharia social para induzir a vítima a agir sem pensar.
+
+## Keylogger
+
+**Vetor de entrada mais comum:** instalação oculta dentro de outro programa (um "cavalo de troia"), geralmente baixado de fontes não confiáveis, sem o conhecimento da vítima.
+
+**Defesas mais relevantes:**
+
+- **Conscientização do usuário:** aqui o foco não é phishing, e sim a origem dos programas instalados. Baixar software apenas de fontes confiáveis e oficiais reduz drasticamente o risco de instalar, sem saber, um programa que embute um keylogger.
+- **Antivírus sempre ativo:** complementa a conscientização, funcionando como uma segunda camada de verificação mesmo quando o usuário comete um deslize.
+- **Firewall:** diferente do antivírus, o firewall não impede a instalação do keylogger (que já ocorreu de forma oculta), mas pode **monitorar e bloquear conexões de saída não autorizadas**. Como o keylogger do desafio envia os dados capturados automaticamente por e-mail, o firewall atua exatamente nesse ponto: detectando e impedindo a tentativa de envio dos dados roubados para fora da rede, antes que o vazamento se concretize.
+
+## Conclusão
+
+Os dois cenários reforçam um princípio comum em segurança da informação: **nenhuma defesa isolada é suficiente**. Antivírus, firewall e conscientização do usuário atuam em momentos diferentes da cadeia de ataque — prevenção da instalação, contenção pós-infecção e redução do fator humano, respectivamente. A combinação dessas camadas (defesa em profundidade) é o que realmente reduz o risco, já que cada uma cobre uma lacuna que as outras não alcançam sozinhas.
